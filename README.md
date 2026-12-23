@@ -62,15 +62,7 @@ It is developed and mostly tested on macOS. TAYF is written mainly in Rust and t
 
 TAYF is shared as a ready-to-run package, not as source code. Download the one for your system:
 
-<!-- Download links point to the ALPHA-0.0.1 GitHub release in MehmetKutsalSarsu/TAYF. -->
 
-| OS | Architecture | Download | How to run |
-| --- | --- | --- | --- |
-| macOS | Apple silicon | [TAYF-0.0.1-macos-arm64.zip](https://github.com/MehmetKutsalSarsu/TAYF/releases/download/ALPHA-0.0.1/TAYF-0.0.1-macos-arm64.zip) | Unzip and open `TAYF.app` |
-| Windows | x64 | [TAYF-0.0.1-windows-x64.zip](https://github.com/MehmetKutsalSarsu/TAYF/releases/download/ALPHA-0.0.1/TAYF-0.0.1-windows-x64.zip) | Unzip and run `Tayf.exe` |
-| Windows | ARM64 | [TAYF-0.0.1-windows-arm64.zip](https://github.com/MehmetKutsalSarsu/TAYF/releases/download/ALPHA-0.0.1/TAYF-0.0.1-windows-arm64.zip) | Unzip and run `Tayf.exe` |
-| Linux | x64 | [TAYF-0.0.1-linux-x64.tar.gz](https://github.com/MehmetKutsalSarsu/TAYF/releases/download/ALPHA-0.0.1/TAYF-0.0.1-linux-x64.tar.gz) | Extract and run `Tayf` |
-| Linux | ARM64 | [TAYF-0.0.1-linux-arm64.tar.gz](https://github.com/MehmetKutsalSarsu/TAYF/releases/download/ALPHA-0.0.1/TAYF-0.0.1-linux-arm64.tar.gz) | Extract and run `Tayf` |
 
  Find all releases on the [Releases page](https://github.com/MehmetKutsalSarsu/TAYF/releases).
 
